@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="zh-Hant"><head><script>window.__H0=location.hash</script><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>台中市立美術館 2028 All WELCOME徵件計畫：吳東龍個展</title>
 <meta name="robots" content="noindex,nofollow">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -74,7 +74,7 @@ header{display:flex;align-items:center;justify-content:space-between;gap:16px;fl
 .howto{list-style:none;margin:12px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:8px 22px;color:var(--muted);font-size:14px}.howto li{display:flex;align-items:center;gap:8px}.howto b{width:22px;height:22px;border-radius:50%;background:var(--ink);color:#fff;display:inline-flex;align-items:center;justify-content:center;font:500 12px/1 "Cormorant Garamond",serif;font-variant-numeric:lining-nums}
 </style>
 <header><div class="brand"><b>台中市立美術館 2028 All WELCOME徵件計畫：吳東龍個展</b></div><div class="types" id="types" role="tablist"></div></header>
-<section class="hero"><h1 id="ttl" hidden>空間設計與規劃</h1><nav class="prim" id="prim"><button data-p="art">展出作品</button><i></i><button data-p="tour" class="on">空間設計與規劃</button><i></i><button data-p="iv">訪談影片</button></nav><p class="lede">點平面圖上的標記看 3D 視角，切換 360° 環景環顧展間，或觀看動線影片。</p><button class="vbtn" id="vbtn" hidden><span class="vth"><img id="vthImg" alt=""><i>▶</i></span><span class="vtx"><b id="vbT">觀看動線影片</b><small id="vbS"></small></span></button><nav class="views" id="views"><button data-v="img" class="on">3D 視角<small id="nv3"></small></button><button data-v="pano">360° 環景<small id="nv360"></small></button><button data-v="film">動線影片<small>0:58</small></button></nav><span id="nvart" hidden></span></section>
+<section class="hero"><h1 id="ttl" hidden>空間設計與規劃</h1><nav class="prim" id="prim"><button data-p="art" class="on">展出作品</button><i></i><button data-p="tour">空間設計與規劃</button><i></i><button data-p="iv">訪談影片</button></nav><p class="lede">點平面圖上的標記看 3D 視角，切換 360° 環景環顧展間，或觀看動線影片。</p><button class="vbtn" id="vbtn" hidden><span class="vth"><img id="vthImg" alt=""><i>▶</i></span><span class="vtx"><b id="vbT">觀看動線影片</b><small id="vbS"></small></span></button><nav class="views" id="views"><button data-v="img" class="on">3D 視角<small id="nv3"></small></button><button data-v="pano">360° 環景<small id="nv360"></small></button><button data-v="film">動線影片<small>0:58</small></button></nav><span id="nvart" hidden></span></section>
 <section class="yt" id="yt"><div class="ytbox"><button class="ytf" id="ytf" aria-label="播放 吳東龍 WU Tung-Lung 訪談影片"><img src="https://i.ytimg.com/vi/EonsGYUXQh0/maxresdefault.jpg" alt="" loading="eager" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/EonsGYUXQh0/hqdefault.jpg'"><span class="ytp"></span></button></div><p class="ytc">吳東龍 WU Tung-Lung｜訪談影片　<a href="https://www.youtube.com/watch?v=EonsGYUXQh0" target="_blank" rel="noopener">在 YouTube 觀看</a></p></section>
 <section class="film" id="film" hidden><div class="fbox"><video id="fvid" controls playsinline preload="metadata"></video></div></section>
 <section class="art" id="art" hidden><div class="artbar"><div><h2>展出作品</h2><p id="artNote"></p></div><div class="sort" id="sort" style="display:none"><span>排序</span><button data-s="def" class="on">預設</button><button data-s="year">年份</button><button data-s="price">價格</button></div></div><div class="grid" id="grid"></div></section>
@@ -291,4 +291,5 @@ function bindF(){const f=document.getElementById('ytf');if(f)f.onclick=function(
 bindF();
 function iv(on){document.body.classList.toggle('v-iv',on);if(on){document.getElementById('fvid').pause();document.querySelectorAll('#prim button').forEach(b=>b.classList.toggle('on',b.dataset.p==='iv'))}else if(box.querySelector('iframe')){box.innerHTML=orig;bindF()}}
 const P=document.getElementById('prim'),P0=P.onclick;P.onclick=function(e){const b=e.target.closest('button');if(!b)return;if(b.dataset.p==='iv'){iv(true);return}iv(false);P0.call(this,e)};})();</script>
+<script>addEventListener('load',()=>setTimeout(()=>{if(!window.__H0){const b=document.querySelector('#prim button[data-p=art]');b&&b.click();scrollTo(0,0)}},0))</script>
 </body></html>
